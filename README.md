@@ -1,4 +1,4 @@
-## Hi there 👋
+Postdoc at [Fiesner Lab](https://friesner.chem.columbia.edu/), Dept. of Chemistry, Columbia University. For complete publications and prior works, please see [Google Scholar page](https://scholar.google.com/citations?hl=en&user=vVMbx1kAAAAJ&view_op=list_works&sortby=pubdate).
 
 <!--
 **hufngvuowng/hufngvuowng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
